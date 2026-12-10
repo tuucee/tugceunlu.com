@@ -3,55 +3,45 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tuğçe Ünlü — Notebook Variants</title>
+  <title>Tuğçe Ünlü — Biyolog & Araştırma Notları</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body data-theme="soft">
-  <div class="theme-bar">
-    <div class="theme-bar__inner">
-      <span class="theme-bar__label">Notebook 2.0</span>
-      <div class="theme-buttons">
-        <button data-set-theme="soft" class="is-active">01 Soft Notebook</button>
-        <button data-set-theme="editorial">02 Editorial Notebook</button>
-        <button data-set-theme="scientific">03 Scientific Notebook</button>
-      </div>
-    </div>
-  </div>
+<body>
 
   <header class="site-header shell">
     <a class="brand" href="#">Tuğçe Ünlü</a>
     <nav>
-      <a href="#writing">Writing</a>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
+      <a href="#writing">Notlar</a>
+      <a href="#projects">Projeler</a>
+      <a href="#about">Hakkımda</a>
     </nav>
   </header>
 
   <main>
     <section class="hero shell">
-      <div class="hero-side-note">FIELD NOTE / 001</div>
+      <div class="hero-side-note">ANKARA · 2026</div>
       <div class="hero-main">
-        <p class="eyebrow">Biology · books · questions · small experiments</p>
-        <h1>Things I’m trying to understand.</h1>
+        <p class="eyebrow">Evrimsel Biyoloji · Hesaplamalı Analiz · Okuma Notları</p>
+        <h1>Biyolojik sistemleri, veriyi ve aklıma takılan soruları anlamaya çalışıyorum.</h1>
         <p class="hero-copy">
-          Bilim, kitaplar, araştırma, öğrenmekte olduğum şeyler ve bazen yalnızca
-          aklımdan çıkmayan sorular üzerine yazıyorum.
+          Termal adaptasyon, evrimsel genomik, tekrarlanabilir veri analizi ve okuduğum
+          kitaplardan geriye kalan düşünceler üzerine tuttuğum çalışma defteri.
         </p>
       </div>
     </section>
 
     <section class="writing shell" id="writing">
       <div class="section-heading">
-        <p class="kicker">Latest writing</p>
-        <span class="issue">Tuesday · 01</span>
+        <p class="kicker">Son Notlar</p>
+        <span class="issue">Aralık 2026</span>
       </div>
 
       <article class="feature-card">
         <div class="feature-copy">
-          <p class="meta">ESSAY · 6 min read</p>
+          <p class="meta">DENEME · 6 dk okuma</p>
           <h2>Bir şeyi gerçekten anlamak ne demek?</h2>
           <p>
             Bir kavramı tanımlayabiliyor olmak onu anladığımız anlamına geliyor mu?
@@ -60,66 +50,76 @@
           <a href="#" class="text-link">Yazıyı oku →</a>
         </div>
         <aside class="margin-note">
-          <span>note</span>
-          <p>Belki de iyi anlatabilmek, gerçekten anlayıp anlamadığımızı test etmenin yollarından biri.</p>
+          <span>Kenar Notu</span>
+          <p>Belki de iyi anlatabilmek, gerçekten anlayıp anlamadığımızı test etmenin en dürüst yoludur.</p>
         </aside>
       </article>
 
       <div class="writing-grid">
         <article>
-          <p class="meta">RESEARCH NOTE</p>
+          <p class="meta">MAKALE NOTU</p>
           <h3>Bir paper’dan sonra aklımda kalan üç soru</h3>
-          <p>Özetlemek yerine yeni sorular üretmek.</p>
+          <p>Bulguları özetlemek yerine yeni araştırma soruları üretmek üzerine.</p>
         </article>
         <article>
-          <p class="meta">READING</p>
+          <p class="meta">OKUMA</p>
           <h3>Altını çizdiğim bir fikir neden günlerce aklımda kaldı?</h3>
-          <p>Kitap notu, çağrışım ve biraz belirsizlik.</p>
+          <p>Kitap notları, çağrışımlar ve biraz belirsizlik.</p>
         </article>
         <article>
-          <p class="meta">PERSONAL</p>
+          <p class="meta">DÜŞÜNCE</p>
           <h3>Son zamanlarda fikrimi değiştirdiğim üç şey</h3>
-          <p>Fikir değiştirmenin düşünmenin izi olması üzerine.</p>
+          <p>Fikir değiştirmenin düşünmenin doğal bir izi olması üzerine.</p>
         </article>
       </div>
     </section>
 
     <section class="project-section shell" id="projects">
       <div class="section-heading">
-        <p class="kicker">Small experiments</p>
-        <span class="issue">Project 01</span>
+        <p class="kicker">Küçük Deneyler & Kod</p>
+        <span class="issue">R / ggplot2</span>
       </div>
 
       <div class="project-card">
         <div class="project-copy">
-          <p class="meta">R · DATA VISUALIZATION · REPRODUCIBILITY</p>
-          <h2>Rebuilding a figure from an evolutionary biology paper</h2>
+          <p class="meta">R · VERİ GÖRSELLEŞTİRME · REPRODUCIBILITY</p>
+          <h2>Evrimsel biyoloji makalesindeki bir figürü yeniden üretmek</h2>
           <p>
-            Bir makaledeki figürü yeniden üretirken yalnızca grafiği değil,
-            verinin yapısını ve biyolojik yorumu da anlamaya çalışıyorum.
+            Bir makaledeki grafiği sıfırdan kodlarken yalnızca görseli değil,
+            verinin arkasındaki istatistiksel yapıyı ve biyolojik yorumu da çözümlüyorum.
           </p>
           <div class="project-actions">
-            <a href="#" class="button-link">Project notes</a>
+            <a href="#" class="button-link">Proje notları</a>
             <a href="#" class="text-link">GitHub ↗</a>
           </div>
         </div>
 
         <div class="chart-wrap">
-          <div class="chart-title">example response</div>
-          <div class="mini-chart">
-            <span style="--h: 38%"></span>
-            <span style="--h: 61%"></span>
-            <span style="--h: 48%"></span>
-            <span style="--h: 80%"></span>
-            <span style="--h: 68%"></span>
-            <span style="--h: 91%"></span>
-          </div>
+          <div class="chart-title">Fig. 1 — Termal Reaksiyon Normu (Örnek Eğri)</div>
+          <svg class="reaction-norm" viewBox="0 0 320 180" aria-label="Termal reaksiyon normu grafiği">
+            <!-- Eksenler -->
+            <line x1="32" y1="150" x2="300" y2="150" stroke="currentColor" stroke-opacity="0.25" />
+            <line x1="32" y1="20" x2="32" y2="150" stroke="currentColor" stroke-opacity="0.25" />
+            <!-- Güven aralığı bandı -->
+            <path d="M 48 125 Q 160 95 280 42 L 280 68 Q 160 115 48 138 Z" fill="var(--accent)" fill-opacity="0.14" />
+            <!-- Klon A eğrisi -->
+            <path d="M 48 131 Q 160 105 280 55" fill="none" stroke="var(--accent)" stroke-width="2" />
+            <!-- Klon B (kesikli) eğrisi -->
+            <path d="M 48 112 Q 160 98 280 86" fill="none" stroke="var(--text)" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.6" />
+            <!-- Veri noktaları -->
+            <circle cx="48" cy="131" r="3.5" fill="var(--accent)" />
+            <circle cx="164" cy="100" r="3.5" fill="var(--accent)" />
+            <circle cx="280" cy="55" r="3.5" fill="var(--accent)" />
+            <!-- Eksen etiketleri -->
+            <text x="166" y="172" text-anchor="middle" font-family="var(--ui)" font-size="9" fill="var(--muted)">SICAKLIK (°C)</text>
+            <text x="14" y="85" text-anchor="middle" transform="rotate(-90 14 85)" font-family="var(--ui)" font-size="9" fill="var(--muted)">YANIT</text>
+          </svg>
         </div>
       </div>
     </section>
 
     <section class="note-section shell">
-      <div class="note-label">CURRENTLY THINKING ABOUT</div>
+      <div class="note-label">ŞU SIRALAR AKLIMDAKİ SORU</div>
       <blockquote>
         “Bir araştırma sorusunu ilginç yapan şey cevabı mı, yoksa bizi başka sorulara götürmesi mi?”
       </blockquote>
@@ -127,37 +127,31 @@
 
     <section class="about shell" id="about">
       <div>
-        <p class="kicker">About</p>
-        <h2>Hi, I’m Tuğçe.</h2>
+        <p class="kicker">Hakkımda</p>
+        <h2>Merhaba, ben Tuğçe.</h2>
       </div>
       <div class="about-copy">
         <p>
           Moleküler biyoloji ve genetik alanında yüksek lisansını tamamlamış bir biyoloğum.
           Evrimsel biyoloji geçmişim var; şu sıralar evrimsel genomik,
-          hesaplamalı biyoloji ve farklı biyolojik soruların peşinden gidiyorum.
+          hesaplamalı biyoloji ve biyolojik sistemlerde adaptasyon üzerine çalışıyorum.
         </p>
         <p>
-          Burası yalnızca akademik işlerimin vitrini değil. Öğrendiğim şeyleri,
-          okuduklarımı, küçük projeleri ve bazen hayatın içinden hikâyeleri kaydettiğim yaşayan bir defter.
+          Burası yalnızca akademik işlerimin bir vitrini değil; öğrendiğim araçları,
+          okuduklarımı, küçük veri analizlerini ve bazen hayatın içinden notları kaydettiğim açık bir defter.
         </p>
       </div>
     </section>
   </main>
 
   <footer class="footer shell">
-    <span>© Tuğçe Ünlü</span>
+    <span>© 2026 Tuğçe Ünlü</span>
     <div>
-      <a href="#">GitHub</a>
-      <a href="#">LinkedIn</a>
-      <a href="#">Email</a>
+      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:hello@tugceunlu.com">E-posta</a>
     </div>
   </footer>
 
-  <div class="theme-notes">
-    <strong id="theme-name">Soft Notebook</strong>
-    <span id="theme-desc">Sıcak, sakin ve kişisel; araştırma defteri hissini yumuşatıyor.</span>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>
